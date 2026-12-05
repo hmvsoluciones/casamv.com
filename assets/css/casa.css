@@ -752,14 +752,14 @@ button {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem;
 }
 
 .gallery__item {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 1 / 1.06;
+  aspect-ratio: 4 / 4.4;
   background: var(--cream-2);
 }
 
