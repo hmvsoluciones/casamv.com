@@ -329,6 +329,20 @@ button {
   top: 6px;
 }
 
+.nav-toggle[aria-expanded="true"] span {
+  background: transparent;
+}
+
+.nav-toggle[aria-expanded="true"] span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
 .site-header.is-solid .nav-toggle {
   border-color: var(--line);
 }
