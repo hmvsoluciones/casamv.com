@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/mail/
+
+Sitemap: https://casamv.com/sitemap.xml
